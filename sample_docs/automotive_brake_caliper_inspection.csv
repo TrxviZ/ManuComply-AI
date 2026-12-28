@@ -1,0 +1,10 @@
+Product Name,Automotive Brake Caliper Housing
+Product ID,ABC-410
+Batch Number,BATCH-ABC-2026-NEW2
+Inspection Date,2026-12-06
+Inspector Name,Karthik Subramanian
+Parameter,Actual Value,Unit,Expected Spec
+Piston Bore Diameter,48.02,mm,48.00 +/- 0.05 mm
+Mounting Hole Pitch,120.14,mm,120.00 +/- 0.15 mm
+Pressure Test Hold,168,bar,Min 160 bar
+Surface Roughness,0.75,um,Max 0.8 um

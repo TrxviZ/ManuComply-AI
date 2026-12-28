@@ -1,0 +1,10 @@
+Product Name,Electronic Control Circuit Board
+Product ID,ECB-900
+Batch Number,BATCH-PCB-2026-NEW3
+Inspection Date,2026-12-06
+Inspector Name,Karthik Subramanian
+Parameter,Actual Value,Unit,Expected Spec
+Board Thickness,1.62,mm,1.60 +/- 0.10 mm
+Insulation Resistance,130,MOhm,Min 100 MOhm
+Solder Joint Void Ratio,18.7,%,Max 15 %
+Output Voltage Regulation,24.1,V,23.5 - 24.5 V

@@ -1,0 +1,15 @@
+# ManuComply AI — Root Python Dependencies (used by Vercel Python Runtime)
+fastapi>=0.115.0
+uvicorn>=0.30.0
+sqlalchemy>=2.0.35
+pydantic>=2.9.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
+openpyxl>=3.1.5
+pypdf>=5.0.0
+reportlab>=4.2.5
+httpx>=0.27.2
+Pillow>=10.4.0
+
+# Uncomment below if deploying with an external PostgreSQL database (Supabase / Neon / Render):
+# psycopg2-binary>=2.9.9

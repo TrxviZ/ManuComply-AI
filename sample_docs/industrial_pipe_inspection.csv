@@ -1,0 +1,10 @@
+Product Name,Industrial Seamless Pipe
+Product ID,ISP-304
+Batch Number,BATCH-PIPE-2026-NEW4
+Inspection Date,2026-12-06
+Inspector Name,Karthik Subramanian
+Parameter,Actual Value,Unit,Expected Spec
+Outer Diameter,60.38,mm,60.30 +/- 0.40 mm
+Wall Thickness,3.35,mm,3.50 - 4.20 mm
+Hydrostatic Pressure,125,bar,Min 120 bar
+Tensile Strength,,MPa,Min 515 MPa

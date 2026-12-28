@@ -1,0 +1,10 @@
+Product Name,Industrial Steel Shaft
+Product ID,ISS-2026
+Batch Number,BATCH-ISS-2026-NEW1
+Inspection Date,2026-12-06
+Inspector Name,Karthik Subramanian
+Parameter,Actual Value,Unit,Expected Spec
+Diameter,20.18,mm,20.00 +/- 0.10 mm
+Length,150.20,mm,150.00 +/- 0.50 mm
+Hardness,62,HRC,60-65 HRC
+Surface Roughness,1.2,um,Max 1.6 um
